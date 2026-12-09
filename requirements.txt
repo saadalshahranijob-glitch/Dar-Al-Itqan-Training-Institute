@@ -1,0 +1,10 @@
+# Environment lock: exact versions the notebook was executed with (Python 3.13.18)
+numpy==2.5.3
+pandas==3.0.5
+scikit-learn==1.9.1
+scipy==1.18.1
+matplotlib==3.11.2
+# Only needed to re-execute the notebook from the command line (not pinned: not installable/verifiable here)
+jupyter
+nbconvert
+ipykernel
