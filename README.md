@@ -1,4 +1,4 @@
-# ITQAN Course Dropout Early-Warning Model
+# Dar Al-Itqan Training Institute
 
 A machine-learning project that predicts, **at enrolment time**, which learners are likely to drop a course, so that the training institute can target retention outreach (advisor call, message, payment-plan offer) where it is most worthwhile.
 
