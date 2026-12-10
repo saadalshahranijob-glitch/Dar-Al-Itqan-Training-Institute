@@ -79,3 +79,7 @@ The random seed is fixed (`SEED = 42`). In Google Colab, upload `itqan_completio
 - The test block has about 1,500 enrolments, so confidence intervals are wide.
 - Returning learners appear in both training and test data. This matches deployment but means results may not transfer to an entirely new learner population.
 - Hyper-parameters were tuned on the same validation folds used to report validation scores (the test block was not used for tuning).
+-
+- SDAIA Academy: https://github.com/SDAIAAcademy
+
+- Course Resources: https://github.com/SDAIAAcademy/ae-201
